@@ -5,6 +5,13 @@ class TokenBar < Formula
   sha256 "96b8529e916253abf84467e5939f9d891b0f88813de54d9cf640bee95a8905dd"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/shrivara/homebrew-tap/releases/download/bottles-token-bar-0.10.0"
+    rebuild 1
+    sha256 arm64_tahoe:   "37e067084e9bf2b3d86c34636921def6ab070491d2d65331f43471f2267c6d40"
+    sha256 arm64_sequoia: "dd7ad473da860950eda0b333be10f5ff91477b51443d682d46a0fdcf79f296cc"
+  end
+
   depends_on macos: :sonoma
 
   def install
