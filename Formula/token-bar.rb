@@ -1,16 +1,9 @@
 class TokenBar < Formula
   desc "Menu bar readout of today's AI usage (Claude Code, Codex, OpenCode, pi)"
   homepage "https://github.com/shrivara/token-bar"
-  url "https://github.com/shrivara/token-bar/archive/refs/tags/v0.9.0.tar.gz"
-  sha256 "c0a710aeba4c015d44d95be2b379bddece04d97108b230f48c6a3577a7528790"
+  url "https://github.com/shrivara/token-bar/archive/refs/tags/v0.10.0.tar.gz"
+  sha256 "96b8529e916253abf84467e5939f9d891b0f88813de54d9cf640bee95a8905dd"
   license "MIT"
-
-  bottle do
-    root_url "https://github.com/shrivara/homebrew-tap/releases/download/bottles-token-bar-0.9.0"
-    rebuild 1
-    sha256 arm64_tahoe:   "70ce5d53db770e0caa3520560cf7453dba2e773ac914b2db8df2853e85174e6d"
-    sha256 arm64_sequoia: "249a44f5bd66d8db8cbe2cccfbffc64efe1f62d4b04a64cb52673af47f4f110f"
-  end
 
   depends_on macos: :sonoma
 
